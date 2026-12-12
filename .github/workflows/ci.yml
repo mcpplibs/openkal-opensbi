@@ -425,9 +425,12 @@ jobs:
           # THE BUILD PROGRAMS' TOOLCHAIN, INSTALLED AND NAMED. openkal 0.27 has a build program
           # (openkal.buildinfo), compiled for this machine; the toolchain a clean runner selects
           # implicitly has no C runtime payload, and its hermetic link check refused it ("the sandbox
-          # toolchain resolves its C runtime outside the sandbox").
-          mcpp toolchain install gcc 16.1.0
-          mcpp toolchain default gcc@16.1.0
+          # toolchain resolves its C runtime outside the sandbox"). The index has no gcc for macOS,
+          # whose default toolchain (the system's LLVM) carries its runtime itself.
+          if [ "$RUNNER_OS" != macOS ]; then
+            mcpp toolchain install gcc 16.1.0
+            mcpp toolchain default gcc@16.1.0
+          fi
           # CROSS-VALIDATION: BUILD THE mcpp UNDER REVIEW AND USE THAT ONE.
           #
           # Empty in the ordinary run, so this job keeps testing the RELEASED
