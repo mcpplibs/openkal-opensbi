@@ -20,7 +20,7 @@ jobs:
     timeout-minutes: 40
     env:
       MCPP_VERSION: 2026.12.13.1
-      XLINGS_VERSION: v2026.8.17.2
+      XLINGS_VERSION: v2026.12.5.3
       XLINGS_NON_INTERACTIVE: '1'
       # The branch of the specification this backend is verified against. It
       # moves with this one; when both are on `main` this becomes `main`.
@@ -326,7 +326,7 @@ jobs:
       # exists, so a change spanning both repositories is reviewed as a whole.
       OPENKAL_BRANCH: ${{ github.head_ref || github.ref_name }}
       MCPP_VERSION: 2026.12.13.1
-      XLINGS_VERSION: v2026.8.17.2
+      XLINGS_VERSION: v2026.12.5.3
       XLINGS_NON_INTERACTIVE: '1'
     steps:
       - uses: actions/checkout@v4
