@@ -272,7 +272,7 @@ int kal_memory_info(kal_memory_status* out) {
 
 // ── The interfaces this machine does not have are absent, and stay absent ───
 //
-// NO `kal_fs_props`, NO `kal_task_props`, AND THAT IS THE MECHANISM RATHER
+// NO `kal_fs_props`, NO `oksbi_task_props`, AND THAT IS THE MECHANISM RATHER
 // THAN AN OMISSION.
 //
 // 0.1.3 defined both as zero, because a capability-querying program failed to
