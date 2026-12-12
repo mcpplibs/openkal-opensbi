@@ -204,4 +204,4 @@ selected to the `core` set — twelve observations held, none failed. Clause 9
 makes the behavioural half a property of every implementation, and an
 implementation of a machine with no operating system is not exempt from it.
 
-[kal]: https://github.com/mcpplibs/openkal
+[kal]: https://github.com/openkal-org/openkal

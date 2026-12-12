@@ -185,7 +185,7 @@ jobs:
       - name: Point at the specification's working tree
         run: |
           set -euo pipefail
-          git clone --quiet https://github.com/mcpplibs/openkal .spec
+          git clone --quiet https://github.com/openkal-org/openkal .spec
           if git -C .spec rev-parse --verify --quiet "origin/$OPENKAL_BRANCH" > /dev/null; then
             git -C .spec checkout --quiet "origin/$OPENKAL_BRANCH"
             echo "the specification is at $OPENKAL_BRANCH"
@@ -268,7 +268,7 @@ jobs:
       - name: The conformance suite runs on the machine with no operating system
         run: |
           set -euo pipefail
-          git clone --quiet https://github.com/mcpplibs/openkal "$RUNNER_TEMP/spec"
+          git clone --quiet https://github.com/openkal-org/openkal "$RUNNER_TEMP/spec"
           if git -C "$RUNNER_TEMP/spec" rev-parse --verify --quiet \
                "origin/$OPENKAL_BRANCH" > /dev/null; then
             git -C "$RUNNER_TEMP/spec" checkout --quiet "origin/$OPENKAL_BRANCH"
@@ -493,7 +493,7 @@ jobs:
       - name: Point at the specification's working tree
         run: |
           set -euo pipefail
-          git clone --quiet https://github.com/mcpplibs/openkal .spec
+          git clone --quiet https://github.com/openkal-org/openkal .spec
           if git -C .spec rev-parse --verify --quiet "origin/$OPENKAL_BRANCH" > /dev/null; then
             git -C .spec checkout --quiet "origin/$OPENKAL_BRANCH"
             echo "the specification is at $OPENKAL_BRANCH"

@@ -28,7 +28,7 @@ license     = "Apache-2.0"
 # of them by name.
 provides    = ["mcpp:kernel-abi=openkal"]
 authors     = ["mcpplibs"]
-repo        = "https://github.com/mcpplibs/openkal-opensbi"
+repo        = "https://github.com/openkal-org/openkal-opensbi"
 
 # The contract, not an implementation of it. Declaring it turns a version
 # mismatch into a resolution-time message rather than a link-time one.
@@ -37,7 +37,7 @@ provides-interfaces = ["openkal.abort", "openkal.env", "openkal.memory", "openka
 
 [dependencies]
 # openkal 0.27, the converged surface (clause 8: every patch release of the minor version).
-openkal = { git = "https://github.com/mcpplibs/openkal.git", branch = "eco/converge" }   # "^0.27.0" once released
+openkal = { git = "https://github.com/openkal-org/openkal.git", branch = "eco/converge" }   # "^0.27.0" once released
 
 # WHAT RECEIVES CONTROL, WHICH IS A STATEMENT ABOUT THE PROGRAM.
 #
