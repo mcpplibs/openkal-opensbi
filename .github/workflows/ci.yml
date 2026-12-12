@@ -108,6 +108,12 @@ jobs:
           fi
           mcpp --version
           mcpp self config --mirror GLOBAL
+          # THE BUILD PROGRAMS' TOOLCHAIN, INSTALLED AND NAMED. openkal 0.27 has a build program
+          # (openkal.buildinfo), compiled for this machine; the toolchain a clean runner selects
+          # implicitly has no C runtime payload, and its hermetic link check refused it ("the sandbox
+          # toolchain resolves its C runtime outside the sandbox").
+          mcpp toolchain install gcc 16.1.0
+          mcpp toolchain default gcc@16.1.0
           # CROSS-VALIDATION: BUILD THE mcpp UNDER REVIEW AND USE THAT ONE.
           #
           # Empty in the ordinary run, so this job keeps testing the RELEASED
@@ -416,6 +422,12 @@ jobs:
           fi
           mcpp --version
           mcpp self config --mirror GLOBAL
+          # THE BUILD PROGRAMS' TOOLCHAIN, INSTALLED AND NAMED. openkal 0.27 has a build program
+          # (openkal.buildinfo), compiled for this machine; the toolchain a clean runner selects
+          # implicitly has no C runtime payload, and its hermetic link check refused it ("the sandbox
+          # toolchain resolves its C runtime outside the sandbox").
+          mcpp toolchain install gcc 16.1.0
+          mcpp toolchain default gcc@16.1.0
           # CROSS-VALIDATION: BUILD THE mcpp UNDER REVIEW AND USE THAT ONE.
           #
           # Empty in the ordinary run, so this job keeps testing the RELEASED
